@@ -1,14 +1,25 @@
 {
-  "latest_date": "2026-12-04",
+  "latest_date": "2026-12-05",
   "assignments": [
     {
-      "date": "2026-12-04",
-      "published_at": "2026-12-04T04:00:00+08:00",
+      "date": "2026-12-05",
+      "published_at": "2026-12-05T04:00:00+08:00",
       "students": [
         {
           "student_id": "S001",
           "display_name": "Marcus",
-          "question_ids": [1, 4, 6, 8, 10, 14, 16, 23, 28, 30],
+          "question_ids": [
+            2,
+            3,
+            5,
+            7,
+            9,
+            12,
+            15,
+            22,
+            24,
+            31
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -19,7 +30,18 @@
         {
           "student_id": "S002",
           "display_name": "Zoe",
-          "question_ids": [1, 4, 6, 8, 10, 14, 16, 23, 28, 30],
+          "question_ids": [
+            2,
+            3,
+            5,
+            7,
+            9,
+            12,
+            15,
+            22,
+            24,
+            31
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -30,7 +52,18 @@
         {
           "student_id": "S003",
           "display_name": "Faye",
-          "question_ids": [1, 4, 6, 8, 10, 14, 16, 23, 28, 30],
+          "question_ids": [
+            2,
+            3,
+            5,
+            7,
+            9,
+            12,
+            15,
+            22,
+            24,
+            31
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -41,7 +74,18 @@
         {
           "student_id": "S004",
           "display_name": "Jubella",
-          "question_ids": [1, 4, 6, 8, 10, 14, 16, 23, 28, 30],
+          "question_ids": [
+            2,
+            3,
+            5,
+            7,
+            9,
+            12,
+            15,
+            22,
+            24,
+            31
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -52,7 +96,134 @@
         {
           "student_id": "S005",
           "display_name": "Aizel",
-          "question_ids": [1, 4, 6, 8, 10, 14, 16, 23, 28, 30],
+          "question_ids": [
+            2,
+            3,
+            5,
+            7,
+            9,
+            12,
+            15,
+            22,
+            24,
+            31
+          ],
+          "levels": {
+            "commission": 1,
+            "bestBuy": 1,
+            "profit": 1,
+            "installment": 1
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T04:00:00+08:00",
+      "students": [
+        {
+          "student_id": "S001",
+          "display_name": "Marcus",
+          "question_ids": [
+            1,
+            4,
+            6,
+            8,
+            10,
+            14,
+            16,
+            23,
+            28,
+            30
+          ],
+          "levels": {
+            "commission": 1,
+            "bestBuy": 1,
+            "profit": 1,
+            "installment": 1
+          }
+        },
+        {
+          "student_id": "S002",
+          "display_name": "Zoe",
+          "question_ids": [
+            1,
+            4,
+            6,
+            8,
+            10,
+            14,
+            16,
+            23,
+            28,
+            30
+          ],
+          "levels": {
+            "commission": 1,
+            "bestBuy": 1,
+            "profit": 1,
+            "installment": 1
+          }
+        },
+        {
+          "student_id": "S003",
+          "display_name": "Faye",
+          "question_ids": [
+            1,
+            4,
+            6,
+            8,
+            10,
+            14,
+            16,
+            23,
+            28,
+            30
+          ],
+          "levels": {
+            "commission": 1,
+            "bestBuy": 1,
+            "profit": 1,
+            "installment": 1
+          }
+        },
+        {
+          "student_id": "S004",
+          "display_name": "Jubella",
+          "question_ids": [
+            1,
+            4,
+            6,
+            8,
+            10,
+            14,
+            16,
+            23,
+            28,
+            30
+          ],
+          "levels": {
+            "commission": 1,
+            "bestBuy": 1,
+            "profit": 1,
+            "installment": 1
+          }
+        },
+        {
+          "student_id": "S005",
+          "display_name": "Aizel",
+          "question_ids": [
+            1,
+            4,
+            6,
+            8,
+            10,
+            14,
+            16,
+            23,
+            28,
+            30
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -69,7 +240,18 @@
         {
           "student_id": "S001",
           "display_name": "Marcus",
-          "question_ids": [21, 22, 23, 24, 25, 26, 27, 28, 31, 32],
+          "question_ids": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            31,
+            32
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -80,7 +262,18 @@
         {
           "student_id": "S002",
           "display_name": "Zoe",
-          "question_ids": [21, 22, 23, 24, 25, 26, 27, 28, 31, 32],
+          "question_ids": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            31,
+            32
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -91,7 +284,18 @@
         {
           "student_id": "S003",
           "display_name": "Faye",
-          "question_ids": [21, 22, 23, 24, 25, 26, 27, 28, 31, 32],
+          "question_ids": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            31,
+            32
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -102,7 +306,18 @@
         {
           "student_id": "S004",
           "display_name": "Jubella",
-          "question_ids": [21, 22, 23, 24, 25, 26, 27, 28, 31, 32],
+          "question_ids": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            31,
+            32
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -113,7 +328,18 @@
         {
           "student_id": "S005",
           "display_name": "Aizel",
-          "question_ids": [21, 22, 23, 24, 25, 26, 27, 28, 31, 32],
+          "question_ids": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            31,
+            32
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -130,7 +356,18 @@
         {
           "student_id": "S001",
           "display_name": "Marcus",
-          "question_ids": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+          "question_ids": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -141,7 +378,18 @@
         {
           "student_id": "S002",
           "display_name": "Zoe",
-          "question_ids": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+          "question_ids": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -152,7 +400,18 @@
         {
           "student_id": "S003",
           "display_name": "Faye",
-          "question_ids": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+          "question_ids": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -163,7 +422,18 @@
         {
           "student_id": "S004",
           "display_name": "Jubella",
-          "question_ids": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+          "question_ids": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -174,7 +444,18 @@
         {
           "student_id": "S005",
           "display_name": "Aizel",
-          "question_ids": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+          "question_ids": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -191,7 +472,18 @@
         {
           "student_id": "S001",
           "display_name": "Marcus",
-          "question_ids": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+          "question_ids": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -202,7 +494,18 @@
         {
           "student_id": "S002",
           "display_name": "Zoe",
-          "question_ids": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+          "question_ids": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -213,7 +516,18 @@
         {
           "student_id": "S003",
           "display_name": "Faye",
-          "question_ids": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+          "question_ids": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -224,7 +538,18 @@
         {
           "student_id": "S004",
           "display_name": "Jubella",
-          "question_ids": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+          "question_ids": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
@@ -235,7 +560,18 @@
         {
           "student_id": "S005",
           "display_name": "Aizel",
-          "question_ids": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+          "question_ids": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
           "levels": {
             "commission": 1,
             "bestBuy": 1,
