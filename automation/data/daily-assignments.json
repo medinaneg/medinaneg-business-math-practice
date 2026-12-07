@@ -1,6 +1,67 @@
 {
-  "latest_date": "2026-12-07",
+  "latest_date": "2026-12-08",
   "assignments": [
+    {
+      "date": "2026-12-08",
+      "published_at": "2026-12-08T04:00:00+08:00",
+      "students": [
+        {
+          "student_id": "S001",
+          "display_name": "Marcus",
+          "question_ids": [1, 17, 5, 22, 6, 23, 31, 9, 12, 24],
+          "levels": {
+            "commission": 1,
+            "bestBuy": 1,
+            "profit": 1,
+            "installment": 1
+          }
+        },
+        {
+          "student_id": "S002",
+          "display_name": "Zoe",
+          "question_ids": [1, 17, 5, 22, 6, 23, 31, 9, 12, 24],
+          "levels": {
+            "commission": 1,
+            "bestBuy": 1,
+            "profit": 1,
+            "installment": 1
+          }
+        },
+        {
+          "student_id": "S003",
+          "display_name": "Faye",
+          "question_ids": [1, 17, 5, 22, 6, 23, 31, 9, 12, 24],
+          "levels": {
+            "commission": 1,
+            "bestBuy": 1,
+            "profit": 1,
+            "installment": 1
+          }
+        },
+        {
+          "student_id": "S004",
+          "display_name": "Jubella",
+          "question_ids": [1, 17, 5, 22, 6, 23, 31, 9, 12, 24],
+          "levels": {
+            "commission": 1,
+            "bestBuy": 1,
+            "profit": 1,
+            "installment": 1
+          }
+        },
+        {
+          "student_id": "S005",
+          "display_name": "Aizel",
+          "question_ids": [1, 17, 5, 22, 6, 23, 31, 9, 12, 24],
+          "levels": {
+            "commission": 1,
+            "bestBuy": 1,
+            "profit": 1,
+            "installment": 1
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "published_at": "2026-12-07T04:00:00+08:00",
